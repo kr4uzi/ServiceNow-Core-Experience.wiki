@@ -1,6 +1,4 @@
-While this feature is obsolete nowadays with Next Experience, there are still valid reasons to use UI16 as Next Experience still suffers from a few issues (for example in the beginning the 'wrong scope' overlay wasn't working).
-
-Out of the box, you cannot load style sheets in UI16, luckily with Core Experience, you can.
+Out of the box, you cannot load style sheets in CoreUI (UI15/UI16/Next Experience), luckily with Core Experience, you can.
 Simply add a new sheet, e.g.:
 
 <img width="743" alt="image" src="https://github.com/kr4uzi/ServiceNow-Core-Experience/assets/5402583/843f17e1-c9e1-47fc-8145-cd6e1e33c9b5">
